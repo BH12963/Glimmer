@@ -1,6 +1,6 @@
 /*
     Glimmer 1.0 - a UCI chess engine written in C17
-    Copyright (c) 2026 Bui Hoang Bach
+    Copyright (c) 2026 BH12963
 
     Permission is hereby granted, free of charge, to any person obtaining a copy
     of this software and associated documentation files (the "Software"), to deal
